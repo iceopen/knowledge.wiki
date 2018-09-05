@@ -1,0 +1,1 @@
+Kubernetes的单机版安装（CentOS7）
