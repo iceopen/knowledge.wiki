@@ -109,7 +109,7 @@ wget http://mirror.centos.org/centos/7/os/x86_64/Packages/python-rhsm-certificat
 rpm -ivh python-rhsm-certificates
 ```
 版本选择参考官网地址
-![python-rhsm-certificates](./images/python-rhsm-certificates.png)
+![python-rhsm-certificates](https://raw.githubusercontent.com/iceopen/knowledge/master/wiki/images/kubernetes/python-rhsm-certificates.png)
 
 
 PS：如果安装过程中，安装失败，我们则需要删除之前已经安装的相关包后重新执行安装命令：
@@ -136,7 +136,7 @@ kubectl create -f mysql-rc.yaml
 稍等片刻，查看POD状态： 
 
 可以看到，我们的POD已经正常启动了。
-![kebecpt ps](./images/3daf7058df1d9b05f05b291cec291114.png)
+![kebecpt ps](https://raw.githubusercontent.com/iceopen/knowledge/master/wiki/images/kubernetes/3daf7058df1d9b05f05b291cec291114.png)
 最后，可以使用docker ps查看目前启动的容器： 
-![docker ps](./images/75ee238cc889d04705f90e596c7db341.png)
+![docker ps](https://raw.githubusercontent.com/iceopen/knowledge/master/wiki/images/kubernetes/75ee238cc889d04705f90e596c7db341.png)
 可以看到，目前启动了两个容器：1个是MySQL容器，还有一个是Kubenetes自带的k8s_POD相关的容器（用于管理POD）。
